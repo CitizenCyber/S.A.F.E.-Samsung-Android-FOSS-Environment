@@ -231,11 +231,27 @@ By seamlessly integrating *Tracker Control* with this setup and deleting/debloat
 
 **Voice Navigation:** Providing spoken directions for *Google Maps* and other navigation tools.
 
-com.google.android.youtube
+- **com.google.android.youtube ->** *Youtube* application.
 
-com.google.ar.core
+- **com.google.ar.core ->** `com.google.ar.core`, known as *Google Play Services for AR*, is a system service that enables augmented reality (AR) experiences on Android devices by providing the underlying technology for *ARCore* apps.
 
-com.google.audio.hearing.visualization.accessibility.scribe
+**Core Function:** It acts as a software development kit (SDK) that allows applications to integrate virtual content with the real world using the device's camera and sensors.
+
+**Key Technologies:** It provides motion tracking to determine the phone's position, environmental understanding to detect surfaces like floors and tables, and light estimation to match virtual object lighting with the real environment.
+
+**Installation:** It is automatically installed and updated on supported Android devices, allowing AR apps to function without requiring separate downloads for the AR framework.
+
+- **com.google.audio.hearing.visualization.accessibility.scribe ->** `com.google.audio.hearing.visualization.accessibility.scribe` is the package name for *Live Transcribe & Sound Notifications*, an Android app designed to make audio accessible for people who are deaf or hard of hearing. It provides real-time speech transcription in over 120 languages, allowing users to see conversations as scrolling text, and offers Sound Notifications that alert users via vibration and visual cues when important environmental sounds occur, such as smoke alarms, doorbells, or baby cries.
+
+**Key features include:**
+
+**Sign-to-text:** Uses the camera to translate American Sign Language into English in real-time.
+
+**Customization:** Users can add custom words for better accuracy and set specific custom sounds for alerts.
+
+**Hardware Support:** Compatible with external Bluetooth, wired, and USB microphones for improved audio reception.
+
+**Requirements:** Requires Android 12 or higher.
 
 com.google.mainline.adservices
 
