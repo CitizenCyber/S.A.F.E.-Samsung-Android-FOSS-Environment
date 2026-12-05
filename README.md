@@ -253,11 +253,23 @@ By seamlessly integrating *Tracker Control* with this setup and deleting/debloat
 
 **Requirements:** Requires Android 12 or higher.
 
-com.google.mainline.adservices
+- **com.google.mainline.adservices ->** `com.google.mainline.adservices` is an *Android Project Mainline* module introduced in Android 13 that supports the Privacy Sandbox initiative for advertising. Its primary function is to provide a centralized, secure framework for ad tracking, conversion measurement, and privacy-preserving ad technologies, replacing fragmented OEM-specific implementations.
 
-com.hiya.star
+**Key details include:**
 
-com.microsoft.appmanager
+**Module Type:** It is delivered as an APEX container (package `com.google.android.adservices`) or an APK (`package com.google.mainline.adservices`) to ensure atomic updates.
+
+**Security & Sandboxing:** The module operates with strict permissions, limiting storage, intents, and broadcasts for ad SDKs to prevent them from inheriting app privileges.
+
+**Update Mechanism:** Updates are distributed via Google Play System Updates (GPSU) or partner-provided OTA mechanisms, allowing Google to push security and feature improvements without requiring a full OS update.
+
+**User Impact:** It enables conversion tracking by managing the digital breadcrumbs that link ad clicks to actions like purchases or sign-ups, while aiming to protect user privacy.
+
+- **com.hiya.star ->** The package `com.hiya.star`, also known as *Hiya Service* or *android-ss-service-lib*, is a system app pre-installed on many Samsung Android devices that provides Caller ID and spam protection.
+
+**NOTE -** Never trust a company which promotes spam blocking features **https://itmunch.com/robocall-caught-sending-customers-confidential-data-without-consent/**. Have a look at their privacy policy. That's pretty scary: **https://hiya.com/fr/hiya-data-policy**.
+
+- **com.microsoft.appmanager ->** `com.microsoft.appmanager` is the package name for the *Link to Windows* app (also known as *Phone Link*) developed by Microsoft Corporation. This application connects Android smartphones to Windows 10 or 11 PCs, enabling users to manage their mobile device directly from their computer.
 
 com.microsoft.skydrive
 
