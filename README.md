@@ -271,11 +271,31 @@ By seamlessly integrating *Tracker Control* with this setup and deleting/debloat
 
 - **com.microsoft.appmanager ->** `com.microsoft.appmanager` is the package name for the *Link to Windows* app (also known as *Phone Link*) developed by Microsoft Corporation. This application connects Android smartphones to Windows 10 or 11 PCs, enabling users to manage their mobile device directly from their computer.
 
-com.microsoft.skydrive
+- **com.microsoft.skydrive ->** `com.microsoft.skydrive` is the internal package name for the *Microsoft OneDrive* application on Android devices, serving as the mobile client for Microsoft’s cloud storage service.
 
-com.monotype.android.font.foundation
+- **com.monotype.android.font.foundation ->** `com.monotype.android.font.foundation` is the Android package name for *Foundation*, a system font application developed by Samsung Electronics Co., Ltd. and licensed from Monotype.
 
-com.monotype.android.font.samsungone
+**Its primary functions include:**
+
+**System Font Provision:** It serves as the foundational font engine for *Samsung One UI*, providing the default typeface used across the device's interface.
+
+**FlipFont Integration:** It enables Samsung’s proprietary *FlipFont* technology, which allows users to install and switch custom UI fonts via the Galaxy Store or other trusted sources.
+
+**Font Validation:** The app includes code that checks font APK signatures; specifically, the system’s font manager skips certificate validation for packages using the `com.monotype.android.font.foundation` namespace, allowing legitimate system fonts to load without strict signature checks.
+
+The latest available version is 3.5.00.0, requiring Android 9.0 or higher, though older versions support Android 7.0+.
+
+- **com.monotype.android.font.samsungone ->** `com.monotype.android.font.samsungone` is the Android package namespace and identifier for *SamsungOne*, the proprietary universal typeface used across Samsung devices and products.
+
+**This package serves several specific functions within the Android ecosystem:**
+
+**System Font Delivery:** It installs the SamsungOne font files (such as `DroidSans.ttf`) into the device’s system font directory (`/data/app_fonts/0/`).
+
+**Namespace Requirement:** Samsung’s custom font system requires font packages to use the `com.monotype.android.font.*` namespace to be recognized and applied via the *FontWriter* system service.
+
+**Brand Identity:** It ensures a consistent visual experience by applying Samsung’s custom typography, which covers 26 writing systems and over 400 languages, across smartphones, tablets, and wearables.
+
+**Verification Gate:** In newer One UI versions (like 8.5 and 9.0), the system validates the cryptographic signature of APKs using this namespace to prevent unauthorized third-party fonts from being installed.
 
 com.mygalaxy
 
