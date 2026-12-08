@@ -297,11 +297,23 @@ The latest available version is 3.5.00.0, requiring Android 9.0 or higher, thoug
 
 **Verification Gate:** In newer One UI versions (like 8.5 and 9.0), the system validates the cryptographic signature of APKs using this namespace to prevent unauthorized third-party fonts from being installed.
 
-com.mygalaxy
+- **com.mygalaxy ->** The package `com.mygalaxy` corresponds to the *My Galaxy* app, an official lifestyle and entertainment application developed by Samsung India Electronics Private Limited for Android devices.
 
-com.opera.max.oem
+- **com.opera.max.oem ->** `com.opera.max.oem` is the package name for *Samsung Max* (formerly *Opera Max*), a pre-installed application on many Samsung devices designed to save mobile data and improve privacy. It functions as a proxy server that intercepts unencrypted internet traffic and routes it through Opera’s servers, where it compresses images and videos and optimizes HTML and CSS before delivering it to the device.
 
-com.osp.app.signin
+- **com.osp.app.signin ->** `com.osp.app.signin` is a system package pre-installed on Samsung Android devices that manages Samsung Account sign-in and authentication. It functions as a background service that handles single sign-on operations, session management, and token refresh, allowing users to access Samsung services without repeatedly entering credentials.
+
+**Key functions include:**
+
+**Authentication Bridge:** It acts as a secure connection between the device and Samsung’s authentication servers, supporting login, logout, and account switching.
+
+**Service Access:** It enables seamless access to Samsung ecosystem features such as *Galaxy Store*, *Samsung Cloud*, *Find My Mobile*, *Samsung Pass*, and *SmartThings*.
+
+**Data Synchronization:** It facilitates the transfer of files, contacts, and app settings when switching from an old device to a new Samsung phone.
+
+**Security Features:** It supports two-step verification and maintains the validity of login sessions for privacy-focused tools like the *Secure Folder*.
+
+It is essential for the proper operation of Samsung account-related features. Removing it may result in login issues or loss of access to Samsung's cloud and some device management services.
 
 com.samsung.aasaservice
 
