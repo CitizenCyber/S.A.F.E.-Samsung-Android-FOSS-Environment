@@ -315,11 +315,23 @@ The latest available version is 3.5.00.0, requiring Android 9.0 or higher, thoug
 
 It is essential for the proper operation of Samsung account-related features. Removing it may result in login issues or loss of access to Samsung's cloud and some device management services.
 
-com.samsung.aasaservice
+- **com.samsung.aasaservice ->** `AASAservice` is a pre-installed Samsung system app that updates and applies security policies on Galaxy devices.
 
-com.samsung.adaptivebrightnessgo
+**Purpose:** Downloads and applies updated security rules (what apps can do, what behaviors are dangerous) between full system updates, communicating with components like the *ASKS* manager and *SCPM*.
 
-com.samsung.android.accessibility.talkback
+**Backup role:** Creates copies of device settings and security policies to Samsung servers via your account, enabling restoration after a factory reset.
+
+**Removability:** Cannot be uninstalled normally; the Disable button is grayed out. It can only be disabled via ADB (`pm disable-user`), though doing so risks breaking features like *Secure Folder*.
+
+- **com.samsung.adaptivebrightnessgo ->** `com.samsung.adaptivebrightnessgo` is a Samsung system app that uses the front-facing camera as an ambient light sensor to adjust screen brightness on devices lacking a dedicated light sensor. Users have reported that this app can cause conflicts with other camera-dependent features, triggering "camera is being used by another app" errors that interfere with face recognition and the flashlight (reported in 2019). The app cannot be disabled or uninstalled through standard settings on affected devices.
+
+- **com.samsung.android.accessibility.talkback ->** `com.samsung.android.accessibility.talkback` is the package name for *TalkBack*, Samsung's pre-installed screen reader service that provides spoken feedback so users can operate their device without seeing the screen.
+
+**Spoken feedback:** Reads aloud everything on screen — icons, text labels, notifications, and menus as you interact with them.
+
+**Gesture-based control:** Tap once to hear an item, double-tap to activate it, swipe left/right to move between items, and use two fingers to scroll.
+
+**Unified experience:** Starting with Android 11, Samsung's Voice Assistant was merged into *TalkBack*, adding multi-finger gestures and a Quick Menu alongside TalkBack's single-finger gestures (as of November 2025).
 
 com.samsung.android.aircommandmanager
 
